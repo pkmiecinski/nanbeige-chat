@@ -1,0 +1,26 @@
+[project]
+name = "nanbeige-chat"
+version = "1.0.0"
+description = "Terminal chat application powered by Nanbeige4.1-3B"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1.0",
+    "transformers>=4.40.0",
+    "accelerate>=0.27.0",
+    "huggingface-hub>=0.20.0",
+    "textual>=1.0.0",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+]
+
+[project.scripts]
+nanbeige = "app.main:main"
+nanbeige-download = "app.download:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]

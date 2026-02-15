@@ -1,0 +1,3 @@
+[console_scripts]
+nanbeige = app.main:main
+nanbeige-download = app.download:main
